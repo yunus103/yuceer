@@ -27,6 +27,7 @@ export default function BlogSection({ posts }: BlogSectionProps) {
           </div>
           
           <Link 
+            prefetch={false}
             href="/blog"
             className="group flex flex-col items-center justify-center bg-white border border-emerald-100 hover:border-emerald-500 rounded-3xl p-4 md:p-6 w-32 h-32 md:w-36 md:h-36 shrink-0 transition-all duration-300 shadow-sm hover:shadow-xl hover:-translate-y-1 block! cursor-pointer self-start"
           >
@@ -75,6 +76,7 @@ export default function BlogSection({ posts }: BlogSectionProps) {
                 </p>
                 
                 <Link 
+                  prefetch={false}
                   href={`/blog/${post.slug}`}
                   className="inline-flex items-center text-emerald-600 font-bold tracking-wide group/link mt-auto uppercase text-sm"
                 >

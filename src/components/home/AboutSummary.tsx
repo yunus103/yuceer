@@ -64,7 +64,7 @@ export default function AboutSummary({ data, aboutPage }: AboutSummaryProps) {
               </p>
               
               {data?.primaryButton && (
-                <Link href={data.primaryButton.link || "/hakkimizda"}>
+                <Link prefetch={false} href={data.primaryButton.link || "/hakkimizda"}>
                   <Button className="rounded-full px-8 py-6 text-sm font-bold tracking-widest uppercase">
                     {data.primaryButton.text || "Daha Fazla Bilgi"}
                   </Button>

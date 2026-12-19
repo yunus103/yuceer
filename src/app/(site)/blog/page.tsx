@@ -65,6 +65,7 @@ export default async function BlogPage() {
                   </p>
                   
                   <Link 
+                    prefetch={false}
                     href={`/blog/${post.slug}`}
                     className="inline-flex items-center text-emerald-600 font-semibold group/link mt-auto"
                   >

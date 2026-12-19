@@ -94,7 +94,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
           </div>
           <h1 className="text-2xl font-black text-neutral-900 mb-2 uppercase tracking-tight">Bir Hata Oluştu</h1>
           <p className="text-neutral-500 mb-8 font-medium">Ürün bilgileri yüklenirken bir sorun oluştu. Lütfen daha sonra tekrar deneyin.</p>
-          <Link href="/urunler">
+          <Link prefetch={false} href="/urunler">
             <Button className="w-full py-6 rounded-2xl bg-emerald-600 text-white font-bold uppercase tracking-widest gap-2">
               <ArrowLeft className="w-4 h-4" /> Ürünlere Dön
             </Button>
@@ -171,9 +171,9 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
             <div className="flex flex-col h-full pt-4">
               {/* Breadcrumbs */}
               <div className="flex items-center gap-2 text-xs font-bold text-neutral-400 mb-6 uppercase tracking-widest">
-                <Link href="/" className="hover:text-emerald-600 transition-colors">Anasayfa</Link>
+                <Link prefetch={false} href="/" className="hover:text-emerald-600 transition-colors">Anasayfa</Link>
                 <span className="text-neutral-300">/</span>
-                <Link href="/urunler" className="hover:text-emerald-600 transition-colors">Ürünler</Link>
+                <Link prefetch={false} href="/urunler" className="hover:text-emerald-600 transition-colors">Ürünler</Link>
                 <span className="text-neutral-300">/</span>
                 <span className="text-emerald-600 line-clamp-1">{product.title}</span>
               </div>
@@ -222,7 +222,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
 
               {/* Strong CTA */}
               <div className="flex flex-col sm:flex-row gap-4 mb-4 mt-auto">
-                <Link href="/iletisim" className="flex-1">
+                <Link prefetch={false} href="/iletisim" className="flex-1">
                   <Button className="w-full bg-emerald-600 hover:bg-emerald-700 text-white h-16 rounded-[1.2rem] font-black uppercase tracking-widest shadow-[0_10px_30px_-10px_rgba(5,150,105,0.4)] hover:shadow-[0_15px_40px_-10px_rgba(5,150,105,0.5)] transition-all">
                     Teklif İste
                   </Button>
@@ -346,7 +346,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
             </div>
 
             <div className="text-center">
-              <Link href="/urunler">
+              <Link prefetch={false} href="/urunler">
                 <Button className="h-16 px-12 rounded-[1.2rem] bg-neutral-900 text-white font-black uppercase tracking-widest hover:bg-emerald-600 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
                   Tüm Ürün Kataloğu
                 </Button>

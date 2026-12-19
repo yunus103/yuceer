@@ -19,7 +19,7 @@ export default function ProductCard({ id, title, shortDescription, category, ima
   return (
     <div className={cn("group flex flex-col h-full bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-[0_30px_50px_-15px_rgba(16,185,129,0.15)] hover:-translate-y-2 transition-all duration-500 border border-neutral-100", className)}>
       {/* Image Frame */}
-      <Link href={`/urunler/${id}`} className="block relative aspect-[4/3] bg-neutral-100 overflow-hidden">
+      <Link prefetch={false} href={`/urunler/${id}`} className="block relative aspect-[4/3] bg-neutral-100 overflow-hidden">
         {image ? (
           <Image
             src={image}
@@ -42,7 +42,7 @@ export default function ProductCard({ id, title, shortDescription, category, ima
 
       {/* Text Section */}
       <div className="p-6 md:p-8 flex-1 flex flex-col bg-white">
-        <Link href={`/urunler/${id}`} className="block">
+        <Link prefetch={false} href={`/urunler/${id}`} className="block">
           <h3 className="text-2xl font-black text-neutral-900 group-hover:text-emerald-600 transition-colors duration-300 mb-3 leading-tight line-clamp-2 uppercase tracking-tight">
             {title}
           </h3>
@@ -53,12 +53,12 @@ export default function ProductCard({ id, title, shortDescription, category, ima
         
         {/* Buttons */}
         <div className="mt-auto grid grid-cols-2 gap-3">
-          <Link href={`/urunler/${id}`} className="col-span-1">
+          <Link prefetch={false} href={`/urunler/${id}`} className="col-span-1">
             <Button variant="outline" className="w-full h-12 rounded-2xl border-neutral-200 text-neutral-800 font-bold text-xs uppercase tracking-widest hover:border-emerald-600 hover:text-emerald-600 hover:bg-emerald-50 transition-all">
               İncele
             </Button>
           </Link>
-          <Link href="/iletisim" className="col-span-1">
+          <Link prefetch={false} href="/iletisim" className="col-span-1">
             <Button className="w-full h-12 rounded-2xl bg-neutral-900 text-white font-bold text-xs uppercase tracking-widest hover:bg-emerald-600 hover:shadow-lg hover:shadow-emerald-600/20 transition-all">
               Teklif Al
             </Button>

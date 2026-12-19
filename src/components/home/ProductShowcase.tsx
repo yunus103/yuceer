@@ -56,7 +56,7 @@ export default function ProductShowcase({ items }: ProductShowcaseProps) {
 
         {/* Bottom Action */}
         <div className="mt-16 flex justify-center">
-            <Link href="/urunler" className="group">
+            <Link prefetch={false} href="/urunler" className="group">
                 <Button variant="outline" className="h-16 px-10 rounded-full border-neutral-200 text-neutral-900 group-hover:bg-emerald-600 group-hover:text-white group-hover:border-emerald-600 transition-all duration-500 font-bold uppercase tracking-widest text-xs gap-3 shadow-sm">
                     TÜM ÜRÜNLERİ İNCELE <ArrowRight className="w-4 h-4 group-hover:translate-x-2 transition-transform" />
                 </Button>

@@ -33,7 +33,7 @@ export default async function Footer() {
           
           {/* Column 1: Brand & Description (Lumbert Style: Left aligned, large text) */}
           <div className="lg:col-span-5 space-y-8">
-            <Link href="/" className="inline-block">
+            <Link prefetch={false} href="/" className="inline-block">
                {logoUrl ? (
                    <div className="relative h-24 w-72">
                        <Image 
@@ -60,7 +60,7 @@ export default async function Footer() {
             {socials && socials.length > 0 && (
               <div className="flex gap-4 pt-4">
                   {socials.map((social: any, idx: number) => (
-                    <Link key={idx} href={social.url} target="_blank" className="p-3 bg-white/5 rounded-full hover:bg-primary hover:text-white transition-all duration-300 text-gray-400">
+                    <Link prefetch={false} key={idx} href={social.url} target="_blank" className="p-3 bg-white/5 rounded-full hover:bg-primary hover:text-white transition-all duration-300 text-gray-400">
                         {social.platform.toLowerCase().includes('instagram') ? <Instagram className="w-5 h-5" /> :
                          social.platform.toLowerCase().includes('facebook') ? <Facebook className="w-5 h-5" /> :
                          social.platform.toLowerCase().includes('linkedin') ? <Linkedin className="w-5 h-5" /> :
@@ -80,7 +80,7 @@ export default async function Footer() {
             <ul className="space-y-4">
               {navLinks.map((item) => (
                   <li key={item.href}>
-                      <Link href={item.href} className="text-gray-400 hover:text-white transition-colors flex items-center gap-2 group">
+                      <Link prefetch={false} href={item.href} className="text-gray-400 hover:text-white transition-colors flex items-center gap-2 group">
                           <span className="w-1.5 h-1.5 rounded-full bg-primary opacity-0 group-hover:opacity-100 transition-opacity"/>
                           {item.label}
                       </Link>

@@ -29,7 +29,7 @@ export default async function ProductsPage() {
           </div>
           <h1 className="text-2xl font-black text-neutral-900 mb-3 uppercase tracking-tight">Bir Hata Oluştu</h1>
           <p className="text-neutral-500 mb-8 leading-relaxed">Ürün portföyümüz yüklenirken bir sorun oluştu. Lütfen bağlantınızı kontrol edip tekrar deneyin.</p>
-          <Link href="/">
+          <Link prefetch={false} href="/">
             <button className="w-full py-4 bg-emerald-600 text-white rounded-2xl font-bold uppercase tracking-widest hover:bg-emerald-700 transition-colors">
               Anasayfaya Dön
             </button>
@@ -106,7 +106,7 @@ export default async function ProductsPage() {
                       <h4 className="text-2xl md:text-3xl font-black uppercase tracking-tight mb-2">Kurumsal Satın Alma</h4>
                       <p className="text-neutral-500 font-medium text-lg">Toptan siparişleriniz ve size özel fiyatlandırma için satış uzmanlarımızla görüşün.</p>
                   </div>
-                  <Link href="/iletisim" className="shrink-0">
+                  <Link prefetch={false} href="/iletisim" className="shrink-0">
                       <button className="px-10 py-5 bg-emerald-600 text-white rounded-2xl font-black uppercase tracking-[0.2em] text-sm shadow-xl hover:bg-emerald-700 hover:shadow-emerald-600/20 active:scale-95 transition-all">
                           Teklif İste
                       </button>

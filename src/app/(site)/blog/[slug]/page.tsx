@@ -101,6 +101,7 @@ export default async function BlogPostPage({ params }: Props) {
           <article className="lg:col-span-2">
             {/* Back button */}
             <Link 
+              prefetch={false}
               href="/blog" 
               className="inline-flex items-center text-neutral-500 hover:text-emerald-600 font-semibold mb-8 transition-colors"
             >
@@ -168,6 +169,7 @@ export default async function BlogPostPage({ params }: Props) {
                   İhtiyacınıza özel, endüstriyel kalitede ahşap çözümleri ve rekabetçi tekliflerimiz için uzman ekibimize ulaşın.
                 </p>
                 <Link 
+                  prefetch={false}
                   href="/iletisim"
                   className="w-full inline-flex items-center justify-center bg-white text-emerald-700 py-3 px-5 rounded-xl text-sm font-bold uppercase tracking-widest hover:bg-neutral-50 hover:shadow-lg transition-all duration-300 relative z-10 group"
                 >
@@ -186,6 +188,7 @@ export default async function BlogPostPage({ params }: Props) {
                   <div className="space-y-4">
                     {products.map((prod: any) => (
                       <Link 
+                        prefetch={false}
                         key={prod._id} 
                         href={`/urunler/${prod.slug}`}
                         className="group flex items-center gap-4 bg-neutral-50 p-3 rounded-2xl hover:bg-white hover:shadow-lg border border-transparent hover:border-neutral-100 transition-all duration-300"
@@ -223,6 +226,7 @@ export default async function BlogPostPage({ params }: Props) {
                   </div>
 
                   <Link 
+                    prefetch={false}
                     href="/urunler"
                     className="mt-6 w-full inline-flex items-center justify-center bg-neutral-900 text-white py-4 px-6 rounded-2xl font-bold uppercase tracking-widest hover:bg-emerald-600 hover:shadow-xl transition-all duration-300 group"
                   >
