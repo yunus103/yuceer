@@ -44,7 +44,7 @@ export default function Navbar({ logo, phone, phone2, email }: NavbarProps) {
         )}
       >
         <div className="container mx-auto px-1 md:px-4 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-1 z-50 group">
+          <Link prefetch={false} href="/" className="flex items-center gap-1 z-50 group">
               {logo ? (
                 <div className="relative h-20 w-60 scale-125 origin-left md:transform-none md:h-24 md:w-72 transition-all duration-300">
                    <Image 
@@ -74,6 +74,7 @@ export default function Navbar({ logo, phone, phone2, email }: NavbarProps) {
               return (
                 <div key={link.href} className="flex items-center gap-2">
                    <Link
+                     prefetch={false}
                      href={link.href}
                      className={cn(
                        "text-[13px] font-bold tracking-widest uppercase transition-colors relative group flex items-center gap-1",
@@ -97,7 +98,8 @@ export default function Navbar({ logo, phone, phone2, email }: NavbarProps) {
 
           {/* Right Actions / CTA */}
           <div className="hidden lg:flex items-center">
-             <Link 
+             <Link
+               prefetch={false}
                href="/iletisim"
                className="bg-emerald-600 hover:bg-emerald-500 text-white px-8 py-3 rounded-full text-[13px] font-bold uppercase tracking-widest transition-all duration-300 shadow-lg shadow-emerald-900/20 hover:shadow-emerald-900/40 hover:-translate-y-0.5 active:translate-y-0"
              >
@@ -144,6 +146,7 @@ export default function Navbar({ logo, phone, phone2, email }: NavbarProps) {
                   const isActive = pathname === link.href || (link.href !== '/' && pathname.startsWith(link.href))
                   return (
                     <Link
+                      prefetch={false}
                       key={link.href}
                       href={link.href}
                       onClick={() => setIsMobileMenuOpen(false)}
@@ -157,6 +160,7 @@ export default function Navbar({ logo, phone, phone2, email }: NavbarProps) {
                   )
                 })}
                 <Link
+                  prefetch={false}
                   href="/iletisim"
                   onClick={() => setIsMobileMenuOpen(false)}
                   className="text-lg font-bold text-emerald-500 border-b border-emerald-500/50 pb-2 flex items-center justify-between group"

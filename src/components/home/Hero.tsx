@@ -115,7 +115,7 @@ export default function Hero({ data }: HeroProps) {
                transition={{ duration: 0.8, ease: "easeOut", delay: 0.4 }}
                className="flex flex-col sm:flex-row items-center gap-4"
              >
-                <Link href={ctaUrl} className="inline-block w-full sm:w-auto">
+                <Link prefetch={false} href={ctaUrl} className="inline-block w-full sm:w-auto">
                   <Button size="lg" className="w-full sm:w-auto rounded-full bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-6 text-base font-bold tracking-widest uppercase transition-all hover:scale-105 active:scale-95 group shadow-xl hover:shadow-emerald-600/20">
                     {ctaLabel} <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                   </Button>
